@@ -46,7 +46,7 @@ tracks:
      pit_entry_coords: "(39.535192,-122.338194),(39.535092,-122.338176)"
      pit_entry_direction: "E"
      pit_out_coords: "(39.538090, -122.338785), (39.538096, -122.338641)"
-     pit_out_direction: "N"
+     pit_out_direction: "NW"
      sectors:
        - S1:
            sector_gate_coords: "(39.538936,-122.342306),(39.538797,-122.342110)"
@@ -216,7 +216,7 @@ tracks:
      pit_entry_coords: "(42.405682,-86.140487),(42.405601,-86.140484)"
      pit_entry_direction: "W"
      pit_out_coords: "(42.409446, -86.140760), (42.409447, -86.140654)"
-     pit_out_direction: "N"
+     pit_out_direction: "NW"
      sectors:
        - S1:
            sector_gate_coords: "(42.410333,-86.138852),(42.410210,-86.138594)"
@@ -315,7 +315,7 @@ tracks:
     pit_entry_coords: "(33.531531, -86.623669),(33.531479, -86.623620)"
     pit_entry_direction: "NE"
     pit_out_coords: "(33.534235, -86.618257),(33.534242, -86.618184)"
-    pit_out_direction: "N"
+    pit_out_direction: "NW"
     sectors:
       - S1:
           sector_gate_coords: "(33.532121,-86.619748),(33.531935,-86.619608)"
