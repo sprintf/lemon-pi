@@ -1,3 +1,4 @@
+# No longer used: tracks are now kept and published from another repo. Editing this file changes nothing.
 
 # Each track must have a start-finish set of coordinates
 # The pit-out coords are used to configure gps to run at a faster rate
